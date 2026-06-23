@@ -1,0 +1,10 @@
+.copilot/
+.bashrc
+.bash_history
+.vscode-server/
+.bash_logout
+.wget-hsts
+.dotnet/
+.cache/
+.ssh/
+.profile
